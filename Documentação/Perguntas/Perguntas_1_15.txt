@@ -1,0 +1,35 @@
+1 - c 
+
+2 - a
+
+3 - b
+
+4 - b
+
+5 - c
+
+6 - c
+
+--------------------
+-- Resposta.docx
+7 - palavra.js
+
+8 - impares.js
+
+9 - inverte.js
+
+10 - dividirnumeros.js
+
+--Resposta.docx
+
+------------------
+11 - JS
+
+12 - TXT
+
+13 - TXT
+
+14 - TXT
+
+15 - TXT
+

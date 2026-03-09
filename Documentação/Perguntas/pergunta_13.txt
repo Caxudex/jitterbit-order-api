@@ -1,0 +1,21 @@
+É possível utilizar múltiplas condições dentro de uma estrutura (if/else) combinando expressões com operadores lógicos como && (AND) e || (OR).
+
+Exemplo: Utilizando AND
+
+let idade = 20;
+let possuiCarteira = true;
+
+if (idade >= 18 && possuiCarteira) {
+    console.log("Pode dirigir");
+}
+
+--------------
+
+Exemplo: Utilizando OR
+
+let usuarioAdmin = false;
+let usuarioEditor = true;
+
+if (usuarioAdmin || usuarioEditor) {
+    console.log("Acesso permitido");
+}

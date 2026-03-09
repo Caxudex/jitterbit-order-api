@@ -1,0 +1,27 @@
+O bloco try é utilizado para envolver trechos de código que podem gerar erros durante a execução. Caso ocorra um erro dentro do bloco try, ele é capturado pelo bloco catch, permitindo tratar o erro sem interromper a execução do programa.
+
+
+Sintaxe básica: 
+
+try {
+   // código que pode gerar erro
+} catch (erro) {
+   // tratamento do erro -- Retorno.error(mensagem)
+};
+
+---------------------
+
+Exemplo:
+
+try {
+    let resultado = 10 / 0;
+
+    if (resultado === Infinity) {
+        throw new Error("Divisão inválida");
+    }
+
+    console.log(resultado);
+
+} catch (erro) {
+    console.log("Erro encontrado: " + erro.message);
+};

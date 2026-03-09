@@ -1,0 +1,20 @@
+É possível lançar manualmente uma exceção utilizando a palavra-chave throw. Ela é usada para gerar um erro de forma controlada quando ocorre uma situação inválida ou inesperada no programa.
+
+Normalmente o throw é utilizado dentro de um bloco try,
+
+Exemplo:
+
+function verificarIdade(idade) {
+
+    if (idade < 18) {
+        throw new Error("Idade mínima não permitida.");
+    }
+    else
+    return "Acesso permitido";
+}
+
+try {
+    console.log(verificarIdade(16));
+} catch (erro) {
+    console.log("Erro: " + erro.message);
+}

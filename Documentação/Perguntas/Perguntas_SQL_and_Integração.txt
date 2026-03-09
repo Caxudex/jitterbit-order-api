@@ -1,0 +1,102 @@
+1. Como você seleciona todas as colunas de uma tabela em SQL? (Nota: 0,2)  
+
+b) SELECT * 
+
+
+
+2. Qual é o comando SQL utilizado para filtrar resultados em uma consulta? (Nota: 0,2)  
+
+d) WHERE 
+
+
+ 
+3. Qual é o comando SQL utilizado para ordenar os resultados de uma consulta em ordem 
+ascendente? (Nota: 0,2)  
+
+d) ORDER BY 
+
+
+
+4. Qual é o comando SQL utilizado para inserir novos dados em uma tabela? (Nota: 0,2)  
+
+b) INSERT 
+
+
+
+5. Qual é o comando SQL utilizado para atualizar dados em uma tabela? (Nota: 0,2)  
+
+b) UPDATE 
+
+
+
+
+-------Integração de sistemas 
+
+
+1. O que é integração de sistemas? (Nota: 0,2)  
+
+a) É um processo de comunicação entre diferentes sistemas de computador para permitir o compartilhamento 
+de dados e funcionalidades. 
+
+
+
+
+2. O que significa API (Interface de Programação de Aplicativos) em integração de sistemas? (Nota: 
+0,2)  
+
+c) Um conjunto de funções e procedimentos que permitem a comunicação entre sistemas. 
+ 
+
+ 
+3.  O que é um Web Service? (Nota: 0,2)  
+
+c) É uma solução para conectar sistemas diferentes via web, usando padrões como XML e SOAP. 
+
+
+
+4. O que é um token de acesso em integração de sistemas? (Nota: 0,2)  
+
+c) Uma chave de autenticação usada para autorizar o acesso a um serviço. 
+
+
+
+
+5. O que é um "webhook" na integração de sistemas? (Nota: 0,2)  
+
+d) É uma URL pública fornecida por um sistema para receber notificações automáticas de outro sistema. 
+
+
+6. O que é JSON? (Nota: 0,2)  
+
+c) Um formato de dados leve e de fácil leitura usado para trocar informações entre sistemas. 
+
+
+
+
+7. Qual é o código de status HTTP que indica sucesso na solicitação? (Nota: 0,2)  
+
+a) 200 OK. 
+
+
+
+
+8. O que são headers HTTP? (Nota: 0,2)  
+
+b) Informações adicionais enviadas pelo cliente e servidor em uma solicitação ou resposta HTTP. 
+
+
+
+
+9. Quais são os delimitadores usados para marcar tags em XML? (Nota: 0,2)  
+
+d) < > 
+
+ 
+10. Qual é a diferença entre integração de sistemas síncrona e assíncrona? (Nota: 0,2) 
+
+a) Na síncrona, a comunicação ocorre em tempo real com respostas imediatas, enquanto na assíncrona, a 
+resposta pode ser recebida em um momento posterior. 
+
+
+--------------------------------------------------------------------------
+
